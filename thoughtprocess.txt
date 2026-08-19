@@ -1,0 +1,16 @@
+3 functions:
+1 for rock 
+1 for scissors
+1 for paper
+
+player one put rock an player two puts rock its a tie but if player two put paper player two wins player one only wins if player two puts scissors
+
+question asked to self : "how would my code know what word each player inputed?"
+answer: for now i think ill just lave it as a keyword and make sure when testing ill write the correct spelling i know thats not good error hanndling but ill improve that once i get my code to work 
+
+SO I ACTUALLY TRIED THIS ONE
+it workked !!!!!
+so what worked and didnt:
+    the whole alrogrithm worked
+    but there is no error handling 
+    its hardcoded 
